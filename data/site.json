@@ -74,17 +74,6 @@
     "title": "Models",
     "entries": [
       {
-        "name": "Ephris",
-        "domain": "Graph",
-        "organization": "Nums AI",
-        "description": "A graph foundation model for node classification.",
-        "links": [
-          { "label": "arXiv", "href": "https://arxiv.org/abs/2609.37057" },
-          { "label": "GitHub", "href": "https://github.com/nums-ai/ephris" },
-          { "label": "Hugging Face", "href": "https://huggingface.co/nums-ai/ephris" }
-        ]
-      },
-      {
         "name": "Causilo 1.5",
         "domain": "Tabular",
         "organization": "Nums AI",
@@ -96,7 +85,18 @@
         ]
       },
       {
-        "name": "Causilo",
+        "name": "Ephris",
+        "domain": "Graph",
+        "organization": "Nums AI",
+        "description": "A graph foundation model for node classification.",
+        "links": [
+          { "label": "arXiv", "href": "https://arxiv.org/abs/2609.37057" },
+          { "label": "GitHub", "href": "https://github.com/nums-ai/ephris" },
+          { "label": "Hugging Face", "href": "https://huggingface.co/nums-ai/ephris" }
+        ]
+      },
+      {
+        "name": "Causilo 1.0",
         "domain": "Tabular",
         "organization": "Nums AI",
         "description": "A tabular foundation model for classification and regression.",
