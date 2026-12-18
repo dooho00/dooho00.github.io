@@ -286,18 +286,6 @@
         "links": [
           { "label": "arXiv", "href": "https://arxiv.org/abs/2609.39673" }
         ]
-      },
-      {
-        "year": "2026",
-        "date": "2026-09-19",
-        "venue": "19 Sep 2026",
-        "title": "Causilo Technical Report",
-        "authors": ["Minyong Cho", "Minho Jeong", "Dooho Lee", "Jinmo Lee", "Jaemin Yoo"],
-        "links": [
-          { "label": "arXiv", "href": "https://arxiv.org/abs/2609.22866" },
-          { "label": "GitHub", "href": "https://github.com/nums-ai/causilo" },
-          { "label": "Hugging Face", "href": "https://huggingface.co/nums-ai/causilo" }
-        ]
       }
     ]
   },
