@@ -51,8 +51,19 @@ class HomepageTests(unittest.TestCase):
         data = json.loads((root / "data/site.json").read_text())
         html = render_html(data)
         entries = data["publications"]["entries"] + data["preprints"]["entries"]
-        self.assertEqual(html.count('class="publication-heading"'), len(entries))
         self.assertEqual(html.count('class="publication-meta"'), len(entries))
+        for key in ("publications", "preprints"):
+            rendered = render_publications(data, key).split("</section>", 1)[0] + "</section>"
+            section = ElementTree.fromstring(rendered)
+            rows = section.findall(".//article")
+            self.assertEqual(len(rows), len(data[key]["entries"]))
+            for row, entry in zip(rows, data[key]["entries"]):
+                self.assertEqual([child.tag for child in row], ["h3", "p", "div"])
+                authors = row.findall("./p[@class='authors']/span[@class='author-name']")
+                self.assertEqual(len(authors), len(entry["authors"]))
+                for name, author in zip(authors, entry["authors"]):
+                    self.assertIn(author, "".join(name.itertext()))
+                self.assertIsNotNone(row.find("./div[@class='publication-meta']/div[@class='pub-year']"))
         for entry in entries:
             self.assertIn(escape(entry["title"], quote=True), html)
             for link in entry["links"]:

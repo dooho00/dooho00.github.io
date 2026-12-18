@@ -91,15 +91,14 @@ def icon_svg(name: str | None) -> str:
 
 
 def author_list(authors: list[str], highlight: str) -> str:
-    rendered = [
-        f'<span class="author-highlight">{e(author)}</span>' if author == highlight else e(author)
-        for author in authors
-    ]
-    if len(rendered) <= 1:
-        return "".join(rendered)
-    if len(rendered) == 2:
-        return f"{rendered[0]} and {rendered[1]}"
-    return f"{', '.join(rendered[:-1])}, and {rendered[-1]}"
+    rendered = []
+    for index, author in enumerate(authors):
+        last = index == len(authors) - 1
+        name = f'<span class="author-highlight">{e(author)}</span>' if author == highlight else e(author)
+        prefix = "and " if last and index else ""
+        suffix = "," if len(authors) > 2 and not last else ""
+        rendered.append(f'<span class="author-name">{prefix}{name}{suffix}</span>')
+    return " ".join(rendered)
 
 
 def paragraph(text: str, class_name: str | None = None, links: list[dict[str, Any]] | None = None) -> str:
@@ -248,10 +247,8 @@ def render_publications(data: dict[str, Any], section_key: str = "publications")
     rows = []
     dialogs = []
     for index, entry in enumerate(item["entries"]):
-        venue_class = "pub-year"
         if entry.get("venues"):
-            venue_class = "pub-year pub-year-stacked"
-            venue = "<br />\n                ".join(
+            venue = " ".join(
                 f'<a href="{e(venue_item["href"])}">{e(venue_item["label"])}</a>'
                 if venue_item.get("href")
                 else e(venue_item["label"])
@@ -294,8 +291,9 @@ def render_publications(data: dict[str, Any], section_key: str = "publications")
                 {publication_links}
               </dialog>''')
         parts = [
-            f'<div class="publication-heading"><h3>{title}</h3><div class="{venue_class}">{venue}</div></div>',
-            f'<div class="publication-meta"><p class="authors">{author_list(entry["authors"], item["highlightAuthor"])}</p>{publication_links}</div>',
+            f'<h3>{title}</h3>',
+            f'<p class="authors">{author_list(entry["authors"], item["highlightAuthor"])}</p>',
+            f'<div class="publication-meta"><div class="pub-year">{venue}</div>{publication_links}</div>',
         ]
         details = "\n".join(parts)
         rows.append(
