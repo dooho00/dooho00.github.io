@@ -104,6 +104,42 @@
     "entries": [
       {
         "year": "2027",
+        "title": "Scalable Graph In-Context Learning with Stronger Predictive Performance",
+        "authors": ["Dooho Lee", "Jinmo Lee", "Minho Jeong", "Kijung Shin", "Jaemin Yoo"],
+        "venue": "ICLR 2027",
+        "venueHref": "https://iclr.cc/Conferences/2027",
+        "links": [
+          { "label": "arXiv", "href": "https://arxiv.org/abs/2609.37057" },
+          { "label": "GitHub", "href": "https://github.com/nums-ai/ephris" },
+          { "label": "Hugging Face", "href": "https://huggingface.co/nums-ai/ephris" },
+          { "label": "OpenReview", "href": "https://openreview.net/forum?id=lDH9P2ZZ4i" }
+        ]
+      },
+      {
+        "year": "2027",
+        "title": "TaskBridge: Bridging Unsupervised Tabular Anomaly Detection and In-Context Learning via Virtual Tasks",
+        "authors": ["Doyun Choi", "Dooho Lee", "Jaemin Yoo"],
+        "venue": "ICLR 2027",
+        "venueHref": "https://iclr.cc/Conferences/2027",
+        "links": [
+          { "label": "arXiv", "href": "https://arxiv.org/abs/2609.36968" },
+          { "label": "OpenReview", "href": "https://openreview.net/forum?id=9BAPF6L77V" }
+        ]
+      },
+      {
+        "year": "2027",
+        "title": "Tabular In-Context Learning for Structural Generalization in Molecular Property Prediction",
+        "authors": ["Jinmo Lee", "Dooho Lee", "Minho Jeong", "Jaemin Yoo"],
+        "venue": "ICLR 2027",
+        "venueHref": "https://iclr.cc/Conferences/2027",
+        "links": [
+          { "label": "arXiv", "href": "https://arxiv.org/abs/2609.38744" },
+          { "label": "GitHub", "href": "https://github.com/nums-ai/MolPAIR" },
+          { "label": "OpenReview", "href": "https://openreview.net/forum?id=xwnxpBcsr1" }
+        ]
+      },
+      {
+        "year": "2027",
         "title": "Structural Domain Adaptation via Operator Alignment",
         "authors": ["Biniyam Aschalew Tolera", "Akotet Yeshaw Tesema", "Cheonwoo Lee", "Dooho Lee", "Aikta Arya", "Jaemin Yoo"],
         "venue": "WSDM 2027",
@@ -238,38 +274,6 @@
         "authors": ["Jinmo Lee", "Dooho Lee", "Minho Jeong", "Jaemin Yoo"],
         "links": [
           { "label": "arXiv", "href": "https://arxiv.org/abs/2609.39673" }
-        ]
-      },
-      {
-        "year": "2026",
-        "date": "2026-09-30",
-        "venue": "30 Sep 2026",
-        "title": "Molecular Property Prediction under Structural Shift with Tabular Foundation Models",
-        "authors": ["Jinmo Lee", "Dooho Lee", "Minho Jeong", "Jaemin Yoo"],
-        "links": [
-          { "label": "arXiv", "href": "https://arxiv.org/abs/2609.38744" }
-        ]
-      },
-      {
-        "year": "2026",
-        "date": "2026-09-29",
-        "venue": "29 Sep 2026",
-        "title": "Message Passing Does More with Less for In-Context Learning on Graphs",
-        "authors": ["Dooho Lee", "Jinmo Lee", "Minho Jeong", "Kijung Shin", "Jaemin Yoo"],
-        "links": [
-          { "label": "arXiv", "href": "https://arxiv.org/abs/2609.37057" },
-          { "label": "GitHub", "href": "https://github.com/nums-ai/ephris" },
-          { "label": "Hugging Face", "href": "https://huggingface.co/nums-ai/ephris" }
-        ]
-      },
-      {
-        "year": "2026",
-        "date": "2026-09-29",
-        "venue": "29 Sep 2026",
-        "title": "TaskBridge: Bridging Unsupervised Tabular Anomaly Detection and In-Context Learning via Virtual Tasks",
-        "authors": ["Doyun Choi", "Dooho Lee", "Jaemin Yoo"],
-        "links": [
-          { "label": "arXiv", "href": "https://arxiv.org/abs/2609.36968" }
         ]
       },
       {
